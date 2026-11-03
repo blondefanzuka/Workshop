@@ -1,0 +1,10 @@
+Georgia + Germany Alliance
+Population: 2223
+Resources: 1362.9331887893286
+Army strength: 397
+Level: 8
+Conquered: false
+Ruler strategy: AGGRESSIVE
+Conquered kingdom count: 1
+Conquered kingdoms:
+Italy
